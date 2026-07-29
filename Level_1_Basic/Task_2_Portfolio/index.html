@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reyhan Ardiya — Creative Frontend Developer & UI Designer. Building beautiful, performant digital experiences.">
+  <title>Reyhan Ardiya — Frontend Developer & Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-bg__orb ambient-bg__orb--1"></div>
+    <div class="ambient-bg__orb ambient-bg__orb--2"></div>
+    <div class="ambient-bg__orb ambient-bg__orb--3"></div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="navbar__name">R<span>.</span>Ardiya</a>
+      <div class="navbar__links" id="navLinks">
+        <a href="#hero" class="navbar__link navbar__link--active">Home</a>
+        <a href="#projects" class="navbar__link">Projects</a>
+        <a href="#skills" class="navbar__link">Skills</a>
+        <a href="#contact" class="navbar__link">Contact</a>
+        <a href="#contact" class="navbar__cta">Hire Me</a>
+      </div>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero section" id="hero">
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__greeting">
+            <span class="wave"><i class="fa-regular fa-hand"></i></span> Hey there, I'm Reyhan
+          </span>
+          <h1 class="hero__title">
+            I craft <span class="gradient">digital products</span><br>
+            with <span class="highlight">pixel-perfect</span> precision
+          </h1>
+          <p class="hero__bio">
+            A passionate frontend developer and UI designer based in Jakarta, Indonesia. 
+            I specialize in building modern, accessible, and beautifully crafted web experiences 
+            that users love.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              View My Work <span class="btn__arrow">→</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              Let's Talk <span class="btn__arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll-hint">
+        <span>Scroll</span>
+        <div class="arrow"></div>
+      </div>
+    </section>
+
+    <section class="tech-stack" aria-label="Technologies I work with">
+      <p class="tech-stack__label">Technologies I Work With</p>
+      <div class="tech-stack__track">
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-bolt"></i></span> JavaScript</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-brands fa-react"></i></span> React</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-caret-up"></i></span> Next.js</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-palette"></i></span> Figma</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-water"></i></span> Tailwind CSS</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-box"></i></span> Node.js</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-database"></i></span> PostgreSQL</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-brands fa-github"></i></span> Git</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-code"></i></span> TypeScript</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-brands fa-python"></i></span> Python</span>
+
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-bolt"></i></span> JavaScript</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-brands fa-react"></i></span> React</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-caret-up"></i></span> Next.js</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-palette"></i></span> Figma</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-water"></i></span> Tailwind CSS</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-box"></i></span> Node.js</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-database"></i></span> PostgreSQL</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-brands fa-github"></i></span> Git</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-solid fa-code"></i></span> TypeScript</span>
+        <span class="tech-stack__item"><span class="tech-stack__icon"><i class="fa-brands fa-python"></i></span> Python</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="projects__header reveal">
+          <div>
+            <span class="section__label">Selected Work</span>
+            <h2 class="section__title">Featured Projects</h2>
+            <p class="section__desc">
+              A curated selection of projects that showcase my skills in design, development, and problem-solving.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects__grid">
+
+          <article class="project-card project-card--featured reveal">
+            <div class="project-card__image">
+              <div class="project-card__image-bg project-card__image-bg--1"><i class="fa-solid fa-bag-shopping"></i></div>
+              <div class="project-card__overlay"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="project-card__tag">React</span>
+                <span class="project-card__tag project-card__tag--accent">Node.js</span>
+                <span class="project-card__tag project-card__tag--orange">Stripe</span>
+              </div>
+              <h3 class="project-card__title">ShopVerse — E-Commerce Platform</h3>
+              <p class="project-card__desc">
+                A full-stack e-commerce application with real-time inventory, Stripe payments, 
+                admin dashboard, and a beautifully responsive storefront. Built for performance and scalability.
+              </p>
+              <a href="#" class="project-card__link">
+                View Project <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__image">
+              <div class="project-card__image-bg project-card__image-bg--2"><i class="fa-solid fa-chart-column"></i></div>
+              <div class="project-card__overlay"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="project-card__tag">Next.js</span>
+                <span class="project-card__tag project-card__tag--accent">D3.js</span>
+              </div>
+              <h3 class="project-card__title">DataPulse — Analytics Dashboard</h3>
+              <p class="project-card__desc">
+                An interactive analytics dashboard with real-time data visualization, custom charts, 
+                and dark/light theme switching.
+              </p>
+              <a href="#" class="project-card__link">
+                View Project <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__image">
+              <div class="project-card__image-bg project-card__image-bg--3"><i class="fa-solid fa-music"></i></div>
+              <div class="project-card__overlay"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="project-card__tag">TypeScript</span>
+                <span class="project-card__tag project-card__tag--orange">Web Audio</span>
+              </div>
+              <h3 class="project-card__title">SoundScape — Music Player</h3>
+              <p class="project-card__desc">
+                A sleek web-based music player with waveform visualization, playlist management, 
+                and audio effects built with Web Audio API.
+              </p>
+              <a href="#" class="project-card__link">
+                View Project <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__image">
+              <div class="project-card__image-bg project-card__image-bg--4"><i class="fa-solid fa-check"></i></div>
+              <div class="project-card__overlay"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="project-card__tag">React</span>
+                <span class="project-card__tag project-card__tag--accent">Firebase</span>
+              </div>
+              <h3 class="project-card__title">TaskFlow — Project Manager</h3>
+              <p class="project-card__desc">
+                A Kanban-style project management tool with drag-and-drop, real-time collaboration, 
+                and team productivity tracking.
+              </p>
+              <a href="#" class="project-card__link">
+                View Project <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__image">
+              <div class="project-card__image-bg project-card__image-bg--1"><i class="fa-solid fa-cloud-sun"></i></div>
+              <div class="project-card__overlay"></div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__tags">
+                <span class="project-card__tag">JavaScript</span>
+                <span class="project-card__tag project-card__tag--orange">REST API</span>
+              </div>
+              <h3 class="project-card__title">Clima — Weather App</h3>
+              <p class="project-card__desc">
+                A beautiful weather application with location-based forecasts, animated backgrounds 
+                that change with conditions, and 7-day outlook.
+              </p>
+              <a href="#" class="project-card__link">
+                View Project <span>→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="reveal">
+          <span class="section__label">Expertise</span>
+          <h2 class="section__title">Skills & Capabilities</h2>
+          <p class="section__desc">
+            I bring a versatile skill set that bridges the gap between design and engineering.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <div class="skill-card reveal">
+            <div class="skill-card__icon skill-card__icon--purple"><i class="fa-solid fa-palette"></i></div>
+            <h3 class="skill-card__title">UI/UX Design</h3>
+            <p class="skill-card__text">
+              Creating intuitive user interfaces and seamless experiences, from wireframes to high-fidelity prototypes.
+            </p>
+            <div class="skill-card__list">
+              <span class="skill-card__pill">Figma</span>
+              <span class="skill-card__pill">Adobe XD</span>
+              <span class="skill-card__pill">Prototyping</span>
+              <span class="skill-card__pill">Design Systems</span>
+              <span class="skill-card__pill">User Research</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card__icon skill-card__icon--green"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3 class="skill-card__title">Frontend Development</h3>
+            <p class="skill-card__text">
+              Building responsive, accessible, and performant web applications with modern frameworks and tools.
+            </p>
+            <div class="skill-card__list">
+              <span class="skill-card__pill">React</span>
+              <span class="skill-card__pill">Next.js</span>
+              <span class="skill-card__pill">TypeScript</span>
+              <span class="skill-card__pill">Tailwind CSS</span>
+              <span class="skill-card__pill">GSAP</span>
+              <span class="skill-card__pill">Three.js</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card__icon skill-card__icon--orange"><i class="fa-solid fa-gear"></i></div>
+            <h3 class="skill-card__title">Backend & Tools</h3>
+            <p class="skill-card__text">
+              Solid understanding of server-side technologies, databases, and development workflows.
+            </p>
+            <div class="skill-card__list">
+              <span class="skill-card__pill">Node.js</span>
+              <span class="skill-card__pill">Express</span>
+              <span class="skill-card__pill">PostgreSQL</span>
+              <span class="skill-card__pill">MongoDB</span>
+              <span class="skill-card__pill">Git</span>
+              <span class="skill-card__pill">Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__wrapper">
+
+          <div class="contact__left reveal">
+            <span class="section__label">Get in Touch</span>
+            <h2 class="section__title">Let's Work Together</h2>
+            <p class="section__desc">
+              I'm always open to new opportunities, interesting projects, and creative collaborations. 
+              Drop me a message and let's build something amazing.
+            </p>
+
+            <div class="contact__channels">
+              <a href="mailto:reyhan@example.com" class="contact__channel">
+                <div class="contact__channel-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div>
+                  <p class="contact__channel-label">Email</p>
+                  <p class="contact__channel-value">reyhan@example.com</p>
+                </div>
+              </a>
+              <a href="#" class="contact__channel">
+                <div class="contact__channel-icon"><i class="fa-brands fa-linkedin"></i></div>
+                <div>
+                  <p class="contact__channel-label">LinkedIn</p>
+                  <p class="contact__channel-value">linkedin.com/in/reyhanardiya</p>
+                </div>
+              </a>
+              <a href="#" class="contact__channel">
+                <div class="contact__channel-icon"><i class="fa-brands fa-github"></i></div>
+                <div>
+                  <p class="contact__channel-label">GitHub</p>
+                  <p class="contact__channel-value">github.com/reyhanardiya</p>
+                </div>
+              </a>
+              <a href="#" class="contact__channel">
+                <div class="contact__channel-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <p class="contact__channel-label">Location</p>
+                  <p class="contact__channel-value">Jakarta, Indonesia</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm" action="#" method="POST">
+            <h3 class="contact__form-title">Send a Message</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;">
+              Send Message <span class="btn__arrow">→</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__copy">&copy; 2026 Reyhan Ardiya. Built with <i class="fa-solid fa-heart"></i> and clean code.</p>
+        <nav class="footer__links">
+          <a href="#hero" class="footer__link">Home</a>
+          <a href="#projects" class="footer__link">Projects</a>
+          <a href="#skills" class="footer__link">Skills</a>
+          <a href="#contact" class="footer__link">Contact</a>
+        </nav>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="GitHub">GH</a>
+          <a href="#" class="footer__social" aria-label="LinkedIn">in</a>
+          <a href="#" class="footer__social" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="footer__social" aria-label="Dribbble">Dr</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('navbar__links--open');
+    });
+
+    document.querySelectorAll('.navbar__link, .navbar__cta').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('navbar__links--open');
+      });
+    });
+
+    const sections = document.querySelectorAll('section[id]');
+    const navLinksAll = document.querySelectorAll('.navbar__link');
+
+    function updateActiveNav() {
+      const scrollY = window.scrollY + 150;
+      sections.forEach(section => {
+        const top = section.offsetTop;
+        const height = section.offsetHeight;
+        const id = section.getAttribute('id');
+
+        if (scrollY >= top && scrollY < top + height) {
+          navLinksAll.forEach(link => {
+            link.classList.remove('navbar__link--active');
+            if (link.getAttribute('href') === '#' + id) {
+              link.classList.add('navbar__link--active');
+            }
+          });
+        }
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav);
+
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal--visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thanks for reaching out! I\'ll get back to you soon. <i class="fa-solid fa-rocket"></i>');
+      e.target.reset();
+    });
+  </script>
+
+</body>
+</html>

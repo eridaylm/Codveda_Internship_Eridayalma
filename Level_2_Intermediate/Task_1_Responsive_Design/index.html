@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LensCraft — A curated photography gallery and visual journal. Explore stunning images across nature, urban, portrait, and travel categories.">
+  <title>LensCraft — Photography Gallery &amp; Visual Journal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="navbar__inner">
+
+        <a href="#" class="navbar__brand">
+          <i class="fa-solid fa-aperture"></i> LensCraft
+        </a>
+
+        <ul class="navbar__menu" id="navMenu">
+          <li><a href="#" class="navbar__link navbar__link--active">Gallery</a></li>
+          <li><a href="#stats" class="navbar__link">About</a></li>
+          <li><a href="#newsletter" class="navbar__link">Subscribe</a></li>
+        </ul>
+
+        <div class="navbar__actions">
+          <button class="navbar__icon-btn" aria-label="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <button class="navbar__icon-btn" aria-label="Bookmarks">
+            <i class="fa-regular fa-bookmark"></i>
+          </button>
+          <a href="#newsletter" class="btn btn--primary btn--sm">
+            <i class="fa-solid fa-plus"></i> Submit
+          </a>
+        </div>
+
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="header" id="header">
+      <div class="container">
+        <div class="header__inner">
+          <div class="header__content">
+            <span class="header__label">
+              <i class="fa-solid fa-camera-retro"></i> Visual Journal
+            </span>
+            <h1 class="header__title">
+              Explore the World Through<br>
+              <span>Our Lens</span>
+            </h1>
+            <p class="header__desc">
+              A curated collection of stunning photography from talented artists worldwide. Discover breathtaking landscapes, urban stories, and intimate portraits.
+            </p>
+          </div>
+
+          <div class="header__actions">
+            <a href="#gallery" class="btn btn--primary">
+              <i class="fa-solid fa-th-large"></i> Browse Gallery
+            </a>
+            <a href="#newsletter" class="btn btn--outline">
+              <i class="fa-regular fa-bell"></i> Get Updates
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="filters" id="filters">
+      <div class="container">
+        <div class="filters__row">
+          <button class="filter-btn filter-btn--active">
+            <i class="fa-solid fa-border-all"></i> All
+          </button>
+          <button class="filter-btn">
+            <i class="fa-solid fa-mountain-sun"></i> Nature
+          </button>
+          <button class="filter-btn">
+            <i class="fa-solid fa-city"></i> Urban
+          </button>
+          <button class="filter-btn">
+            <i class="fa-solid fa-user"></i> Portrait
+          </button>
+          <button class="filter-btn">
+            <i class="fa-solid fa-plane"></i> Travel
+          </button>
+          <button class="filter-btn">
+            <i class="fa-solid fa-utensils"></i> Food
+          </button>
+          <button class="filter-btn">
+            <i class="fa-solid fa-palette"></i> Abstract
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="gallery__grid">
+
+          <article class="gallery__card gallery__card--featured fade-in">
+            <div class="gallery__card-image">
+              <img
+                class="gallery__card-img"
+                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&h=700&fit=crop"
+                alt="Majestic mountain range at golden hour with clouds flowing through valleys"
+                loading="lazy"
+              >
+              <span class="gallery__card-badge gallery__card-badge--nature">
+                <i class="fa-solid fa-mountain-sun"></i> Nature
+              </span>
+              <div class="gallery__card-overlay">
+                <div class="gallery__card-overlay-actions">
+                  <button class="gallery__card-overlay-btn" aria-label="Like this photo">
+                    <i class="fa-regular fa-heart"></i>
+                  </button>
+                  <button class="gallery__card-overlay-btn" aria-label="Share this photo">
+                    <i class="fa-solid fa-share-nodes"></i>
+                  </button>
+                  <button class="gallery__card-overlay-btn" aria-label="Expand this photo">
+                    <i class="fa-solid fa-expand"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="gallery__card-body">
+              <div class="gallery__card-meta">
+                <div class="gallery__card-author">
+                  <div class="gallery__card-author-avatar">AK</div>
+                  Aria Kim
+                </div>
+                <span class="gallery__card-date">
+                  <i class="fa-regular fa-clock"></i> Jan 15, 2026
+                </span>
+              </div>
+              <h2 class="gallery__card-title">Golden Hour at the Mountain Summit</h2>
+              <p class="gallery__card-desc">
+                Captured during a 3-day alpine expedition, this shot showcases the ethereal beauty of sunrise breaking through the clouds above the Swiss Alps.
+              </p>
+              <div class="gallery__card-footer">
+                <div class="gallery__card-stats">
+                  <span class="gallery__card-stat"><i class="fa-regular fa-heart"></i> 2.4k</span>
+                  <span class="gallery__card-stat"><i class="fa-regular fa-comment"></i> 186</span>
+                  <span class="gallery__card-stat"><i class="fa-regular fa-eye"></i> 12k</span>
+                </div>
+                <a href="#" class="gallery__card-read-more">
+                  View <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery__card fade-in">
+            <div class="gallery__card-image">
+              <img
+                class="gallery__card-img"
+                src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&h=400&fit=crop"
+                alt="Aerial view of illuminated city skyline at night"
+                loading="lazy"
+              >
+              <span class="gallery__card-badge gallery__card-badge--urban">
+                <i class="fa-solid fa-city"></i> Urban
+              </span>
+              <div class="gallery__card-overlay">
+                <div class="gallery__card-overlay-actions">
+                  <button class="gallery__card-overlay-btn" aria-label="Like"><i class="fa-regular fa-heart"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Share"><i class="fa-solid fa-share-nodes"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Expand"><i class="fa-solid fa-expand"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="gallery__card-body">
+              <div class="gallery__card-meta">
+                <div class="gallery__card-author">
+                  <div class="gallery__card-author-avatar">MC</div>
+                  Marcus Chen
+                </div>
+                <span class="gallery__card-date"><i class="fa-regular fa-clock"></i> Feb 8, 2026</span>
+              </div>
+              <h3 class="gallery__card-title">City Lights After Midnight</h3>
+              <p class="gallery__card-desc">
+                The metropolis transforms into a sea of light after dark, revealing hidden patterns and rhythms of urban life.
+              </p>
+              <div class="gallery__card-footer">
+                <div class="gallery__card-stats">
+                  <span class="gallery__card-stat"><i class="fa-regular fa-heart"></i> 1.8k</span>
+                  <span class="gallery__card-stat"><i class="fa-regular fa-comment"></i> 94</span>
+                </div>
+                <a href="#" class="gallery__card-read-more">View <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery__card fade-in">
+            <div class="gallery__card-image">
+              <img
+                class="gallery__card-img"
+                src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&h=400&fit=crop"
+                alt="Close-up portrait with dramatic studio lighting"
+                loading="lazy"
+              >
+              <span class="gallery__card-badge gallery__card-badge--portrait">
+                <i class="fa-solid fa-user"></i> Portrait
+              </span>
+              <div class="gallery__card-overlay">
+                <div class="gallery__card-overlay-actions">
+                  <button class="gallery__card-overlay-btn" aria-label="Like"><i class="fa-regular fa-heart"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Share"><i class="fa-solid fa-share-nodes"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Expand"><i class="fa-solid fa-expand"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="gallery__card-body">
+              <div class="gallery__card-meta">
+                <div class="gallery__card-author">
+                  <div class="gallery__card-author-avatar">SR</div>
+                  Sofia Reyes
+                </div>
+                <span class="gallery__card-date"><i class="fa-regular fa-clock"></i> Mar 2, 2026</span>
+              </div>
+              <h3 class="gallery__card-title">Echoes of Expression</h3>
+              <p class="gallery__card-desc">
+                A minimalist portrait series exploring raw emotion through dramatic shadow play and single light source.
+              </p>
+              <div class="gallery__card-footer">
+                <div class="gallery__card-stats">
+                  <span class="gallery__card-stat"><i class="fa-regular fa-heart"></i> 3.1k</span>
+                  <span class="gallery__card-stat"><i class="fa-regular fa-comment"></i> 210</span>
+                </div>
+                <a href="#" class="gallery__card-read-more">View <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery__card fade-in">
+            <div class="gallery__card-image">
+              <img
+                class="gallery__card-img"
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop"
+                alt="Tropical beach with turquoise water and palm trees"
+                loading="lazy"
+              >
+              <span class="gallery__card-badge gallery__card-badge--travel">
+                <i class="fa-solid fa-plane"></i> Travel
+              </span>
+              <div class="gallery__card-overlay">
+                <div class="gallery__card-overlay-actions">
+                  <button class="gallery__card-overlay-btn" aria-label="Like"><i class="fa-regular fa-heart"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Share"><i class="fa-solid fa-share-nodes"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Expand"><i class="fa-solid fa-expand"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="gallery__card-body">
+              <div class="gallery__card-meta">
+                <div class="gallery__card-author">
+                  <div class="gallery__card-author-avatar">LT</div>
+                  Liam Torres
+                </div>
+                <span class="gallery__card-date"><i class="fa-regular fa-clock"></i> Mar 20, 2026</span>
+              </div>
+              <h3 class="gallery__card-title">Paradise Found in the Tropics</h3>
+              <p class="gallery__card-desc">
+                Crystal clear waters meet powder-white sand on the shores of the Maldives. A postcard come to life.
+              </p>
+              <div class="gallery__card-footer">
+                <div class="gallery__card-stats">
+                  <span class="gallery__card-stat"><i class="fa-regular fa-heart"></i> 4.2k</span>
+                  <span class="gallery__card-stat"><i class="fa-regular fa-comment"></i> 305</span>
+                </div>
+                <a href="#" class="gallery__card-read-more">View <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery__card fade-in">
+            <div class="gallery__card-image">
+              <img
+                class="gallery__card-img"
+                src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&h=400&fit=crop"
+                alt="Misty forest trail with rays of sunlight filtering through trees"
+                loading="lazy"
+              >
+              <span class="gallery__card-badge gallery__card-badge--nature">
+                <i class="fa-solid fa-mountain-sun"></i> Nature
+              </span>
+              <div class="gallery__card-overlay">
+                <div class="gallery__card-overlay-actions">
+                  <button class="gallery__card-overlay-btn" aria-label="Like"><i class="fa-regular fa-heart"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Share"><i class="fa-solid fa-share-nodes"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Expand"><i class="fa-solid fa-expand"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="gallery__card-body">
+              <div class="gallery__card-meta">
+                <div class="gallery__card-author">
+                  <div class="gallery__card-author-avatar">EN</div>
+                  Elena Novak
+                </div>
+                <span class="gallery__card-date"><i class="fa-regular fa-clock"></i> Apr 5, 2026</span>
+              </div>
+              <h3 class="gallery__card-title">Whispers in the Misty Forest</h3>
+              <p class="gallery__card-desc">
+                Morning mist creates an otherworldly atmosphere in the ancient redwood forest, light filtering through ancient canopies.
+              </p>
+              <div class="gallery__card-footer">
+                <div class="gallery__card-stats">
+                  <span class="gallery__card-stat"><i class="fa-regular fa-heart"></i> 1.5k</span>
+                  <span class="gallery__card-stat"><i class="fa-regular fa-comment"></i> 73</span>
+                </div>
+                <a href="#" class="gallery__card-read-more">View <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="gallery__card fade-in">
+            <div class="gallery__card-image">
+              <img
+                class="gallery__card-img"
+                src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=600&h=400&fit=crop"
+                alt="Person walking through narrow alley in old European city"
+                loading="lazy"
+              >
+              <span class="gallery__card-badge gallery__card-badge--urban">
+                <i class="fa-solid fa-city"></i> Urban
+              </span>
+              <div class="gallery__card-overlay">
+                <div class="gallery__card-overlay-actions">
+                  <button class="gallery__card-overlay-btn" aria-label="Like"><i class="fa-regular fa-heart"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Share"><i class="fa-solid fa-share-nodes"></i></button>
+                  <button class="gallery__card-overlay-btn" aria-label="Expand"><i class="fa-solid fa-expand"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="gallery__card-body">
+              <div class="gallery__card-meta">
+                <div class="gallery__card-author">
+                  <div class="gallery__card-author-avatar">JP</div>
+                  James Park
+                </div>
+                <span class="gallery__card-date"><i class="fa-regular fa-clock"></i> Apr 18, 2026</span>
+              </div>
+              <h3 class="gallery__card-title">The Hidden Alleys of Lisbon</h3>
+              <p class="gallery__card-desc">
+                Narrow cobblestone streets and pastel-colored facades tell centuries of stories in the oldest neighborhood of Lisbon.
+              </p>
+              <div class="gallery__card-footer">
+                <div class="gallery__card-stats">
+                  <span class="gallery__card-stat"><i class="fa-regular fa-heart"></i> 2.0k</span>
+                  <span class="gallery__card-stat"><i class="fa-regular fa-comment"></i> 128</span>
+                </div>
+                <a href="#" class="gallery__card-read-more">View <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-bar" id="stats">
+      <div class="container">
+        <div class="stats-bar__grid">
+          <div class="stats-bar__item fade-in">
+            <div class="stats-bar__icon stats-bar__icon--teal">
+              <i class="fa-solid fa-images"></i>
+            </div>
+            <div class="stats-bar__number">12,400+</div>
+            <div class="stats-bar__label">Photos Published</div>
+          </div>
+          <div class="stats-bar__item fade-in">
+            <div class="stats-bar__icon stats-bar__icon--indigo">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <div class="stats-bar__number">3,200+</div>
+            <div class="stats-bar__label">Active Photographers</div>
+          </div>
+          <div class="stats-bar__item fade-in">
+            <div class="stats-bar__icon stats-bar__icon--rose">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <div class="stats-bar__number">890k</div>
+            <div class="stats-bar__label">Total Likes</div>
+          </div>
+          <div class="stats-bar__item fade-in">
+            <div class="stats-bar__icon stats-bar__icon--amber">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="stats-bar__number">85+</div>
+            <div class="stats-bar__label">Countries Represented</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <div class="container">
+        <div class="newsletter__box fade-in">
+          <div class="newsletter__icon">
+            <i class="fa-solid fa-envelope-open-text"></i>
+          </div>
+          <h2 class="newsletter__title">Stay Inspired Weekly</h2>
+          <p class="newsletter__desc">
+            Get a curated selection of the best photography and stories delivered to your inbox every Thursday.
+          </p>
+          <form class="newsletter__form" id="newsletterForm" action="#" method="POST">
+            <input
+              class="newsletter__input"
+              type="email"
+              placeholder="Enter your email address"
+              aria-label="Email address"
+              required
+            >
+            <button type="submit" class="btn btn--primary">
+              <i class="fa-solid fa-paper-plane"></i> Subscribe
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <i class="fa-solid fa-aperture"></i> LensCraft
+          </div>
+          <p class="footer__brand-desc">
+            A community-driven photography platform celebrating visual storytelling from around the globe.
+          </p>
+
+          <div class="footer__socials">
+            <a href="#" class="footer__social" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" class="footer__social" aria-label="Twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="#" class="footer__social" aria-label="Behance">
+              <i class="fa-brands fa-behance"></i>
+            </a>
+            <a href="#" class="footer__social" aria-label="Pinterest">
+              <i class="fa-brands fa-pinterest-p"></i>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <nav class="footer__links">
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Gallery</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Categories</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Trending</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Collections</a>
+          </nav>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Community</h4>
+          <nav class="footer__links">
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Submit Photo</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Challenges</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Blog</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-chevron-right"></i> Support</a>
+          </nav>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Contact Us</h4>
+          <nav class="footer__links">
+            <a href="#" class="footer__link"><i class="fa-solid fa-envelope"></i> hello@lenscraft.com</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-location-dot"></i> San Francisco, CA</a>
+            <a href="#" class="footer__link"><i class="fa-solid fa-phone"></i> +1 (555) 987-6543</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">2026 LensCraft. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('navbar__menu--open');
+    });
+
+    document.querySelectorAll('.navbar__link').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('navbar__menu--open');
+      });
+    });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('filter-btn--active'));
+        btn.classList.add('filter-btn--active');
+      });
+    });
+
+    const fadeElements = document.querySelectorAll('.fade-in');
+
+    const fadeObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+
+          setTimeout(() => {
+            entry.target.classList.add('fade-in--visible');
+          }, index * 80);
+          fadeObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.08,
+      rootMargin: '0px 0px -30px 0px'
+    });
+
+    fadeElements.forEach(el => fadeObserver.observe(el));
+
+    document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Thank you for subscribing! You will receive our weekly digest every Thursday.');
+      e.target.reset();
+    });
+  </script>
+
+</body>
+</html>
